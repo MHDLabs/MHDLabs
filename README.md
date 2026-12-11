@@ -50,7 +50,7 @@ A short motion piece introducing the MHDLabs identity, built as a standalone, de
 | [⚡ Nyra](https://github.com/MHDLabs/Nyra) | A self-hosted AI assistant for Telegram, running on Cloudflare Workers. |
 | [📬 TempMail-CFW](https://github.com/MHDLabs/TempMail-CFW) | A lightweight temporary email service built with Cloudflare Workers and D1. |
 | [🛰️ TWP-CF](https://github.com/MHDLabs/TWP-CF) | A Telegram MTProto web proxy powered by Cloudflare Workers. |
-| [🧰 BPB-Worker-Panel](https://github.com/MHDLabs/BPB-Worker-Panel) | A configurable Cloudflare-based panel for proxy tools and network utilities. |
+| [⚓ EdgeHarbor](https://github.com/MHDLabs/EdgeHarbor) | An Enzonic-first VLESS gateway and subscription application, with host compatibility still under validation. |
 | [🐍 Terminal-Snake](https://github.com/MHDLabs/Terminal-Snake) | A lightweight terminal Snake game written in Python, with local-only score records. |
 | [🌧️ Under the Noise Rain](https://github.com/MHDLabs/under-the-noise-rain) | A Persian post-apocalyptic story with an offline-first web reader and Android build. |
 
